@@ -93,7 +93,7 @@ I also enjoy game development with Godot and Unity, as well as embedded systems 
 | Project | Description |
 |:---|:---|
 | Akabe QR | QR-based digital restaurant menu system | www.akabeqr.com.tr
-| Akabe QR | Digital invitation system | www.akabedijitaldavetiye.com
+| Akabe Dijital Davetiye | Digital invitation system | www.akabedijitaldavetiye.com
 | LastStop | 3D psychological horror game developed with Godot |
 | Embedded Projects | ESP32 and Arduino-based electronics projects |
 
