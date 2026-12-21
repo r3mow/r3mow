@@ -141,7 +141,7 @@ QR-Based Digital Restaurant Menu
 
 Digital Invitation Platform
 
-<a href="https://www.akabedijitaldavetiye.com">VISIT PROJECT ↗</a>
+<a href="https://www.akabedijitaldavetiye.com.tr">VISIT PROJECT ↗</a>
 
 </td>
 </tr>
