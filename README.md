@@ -248,26 +248,18 @@ Electronics & Hardware Development
 
 ---
 
-<h2 align="center">06 // CONTRIBUTION TRACKER</h2>
+<h2 align="center">06 // NETWORK CONNECTION</h2>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=r3mow&bg_color=080808&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20LOG"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/r3mow/r3mow/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-
-</div>
-
----
-
-<h2 align="center">07 // NETWORK CONNECTION</h2>
-
-<div align="center">
-
+<a href="https://www.omermuaz.com.tr">
+  <img src="https://img.shields.io/badge/WEBSITE-omermuaz.com.tr-111111?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 <a href="https://github.com/r3mow">
-<img src="https://img.shields.io/badge/GITHUB-r3mow-111111?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-r3mow-111111?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://tryhackme.com/p/r3mow">
+  <img src="https://img.shields.io/badge/TRYHACKME-r3mow-111111?style=for-the-badge&logo=tryhackme&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -288,10 +280,3 @@ Electronics & Hardware Development
 > SECURE
 > BUILD
 > REPEAT
-```
-
-**LESS TALK. MORE BUILDING.**
-
-<sub>© r3mow // 2026 — ALL SYSTEMS OPERATIONAL</sub>
-
-</div>
