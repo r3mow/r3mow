@@ -261,7 +261,7 @@ Electronics & Hardware Development
 <a href="https://tryhackme.com/p/r3mow">
   <img src="https://img.shields.io/badge/TRYHACKME-r3mow-111111?style=for-the-badge&logo=tryhackme&logoColor=white"/>
 </a>
-
+<img src="https://cdn-images.tryhackme.com/public-profile/r3mow/badge-dark-abd6c07f5d1f.png" alt="r3mow's TryHackMe badge." width="400">
 <br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2000&pause=700&color=FFFFFF&center=true&vCenter=true&width=500&height=35&lines=Connection+established...;Welcome+to+my+workspace."/>
